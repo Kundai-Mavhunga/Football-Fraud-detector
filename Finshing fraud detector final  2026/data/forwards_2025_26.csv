@@ -1,0 +1,149 @@
+Player,Club,Min,Shots,xG,npxG,xG/shot,xG/90,G
+Erling Haaland,Manchester City,2958,126,26.23,22.95,0.21,0.8,27
+Igor Thiago,Brentford,3284,84,20.59,13.21,0.25,0.56,22
+Dominic Calvert-Lewin,Leeds United,2726,74,16.33,12.23,0.22,0.54,14
+João Pedro,Chelsea,2674,73,14.93,14.93,0.2,0.5,15
+Ollie Watkins,Aston Villa,2852,83,14.85,14.85,0.18,0.47,16
+Jean-Philippe Mateta,Crystal Palace,2222,63,14.59,11.31,0.23,0.59,12
+Danny Welbeck,Brighton & Hove Albion,2268,56,12.94,10.48,0.23,0.51,13
+Bryan Mbeumo,Manchester United,2621,73,11.63,11.63,0.16,0.4,11
+Raúl Jiménez,Fulham,2206,74,11.6,8.32,0.16,0.47,9
+Viktor Gyökeres,Arsenal,2254,55,11.6,9.14,0.21,0.46,14
+Kevin Schade,Brentford,2757,57,11.54,10.72,0.2,0.38,8
+Ismaïla Sarr,Crystal Palace,2176,48,10.96,8.5,0.23,0.45,9
+Evanilson,Bournemouth,2759,70,10.92,10.92,0.16,0.36,6
+Hugo Ekitiké,Liverpool,1810,65,10.23,10.23,0.16,0.51,11
+Benjamin Šeško,Manchester United,1635,61,9.13,9.13,0.15,0.5,11
+Marcus Tavernier,Bournemouth,2738,70,8.91,7.27,0.13,0.29,7
+Beto,Everton,1613,43,8.88,8.88,0.21,0.5,9
+Richarlison,Tottenham Hotspur,1957,61,8.81,8.81,0.14,0.41,11
+Anthony Gordon,Newcastle United,1817,48,8.72,6.26,0.18,0.43,6
+Cody Gakpo,Liverpool,2754,87,8.54,8.54,0.1,0.28,7
+Dango Ouattara,Brentford,2279,56,8.49,8.49,0.15,0.34,7
+Thierno Barry,Everton,1932,38,8.4,8.4,0.22,0.39,8
+Lukas Nmecha,Leeds United,1092,30,8.13,5.67,0.27,0.67,6
+Mohamed Salah,Liverpool,2148,68,7.95,7.13,0.12,0.33,7
+Zian Flemming,Burnley,1808,53,7.86,6.22,0.15,0.39,11
+Callum Wilson,West Ham United,1262,38,7.73,7.73,0.2,0.55,7
+Jarrod Bowen,West Ham United,3405,79,7.45,6.63,0.09,0.2,9
+Bukayo Saka,Arsenal,2225,71,7.41,6.59,0.1,0.3,7
+Matheus Cunha,Manchester United,2503,90,7.39,7.39,0.08,0.27,10
+Brian Brobbey,Sunderland,1944,36,6.97,6.97,0.19,0.32,7
+Nick Woltemade,Newcastle United,1939,32,6.75,5.93,0.21,0.31,8
+Igor Jesus,Nottingham Forest,2320,70,6.44,5.62,0.09,0.25,6
+Diego Gómez,Brighton & Hove Albion,2136,42,6.31,6.31,0.15,0.27,5
+Phil Foden,Manchester City,2107,55,6.01,6.01,0.11,0.26,7
+Harry Wilson,Fulham,2691,78,5.91,5.91,0.08,0.2,10
+Tolu Arokodare,Wolverhampton,1438,47,5.67,4.85,0.12,0.35,3
+Leandro Trossard,Arsenal,2006,53,5.59,5.59,0.11,0.25,6
+Amad Diallo,Manchester United,2344,53,5.57,5.57,0.11,0.21,2
+Noah Okafor,Leeds United,1573,35,5.44,5.44,0.16,0.31,8
+Valentín Castellanos,West Ham United,1395,50,5.4,5.4,0.11,0.35,6
+Jørgen Strand Larsen,Crystal Palace,2316,44,5.39,3.75,0.12,0.21,4
+Crysencio Summerville,West Ham United,2480,54,5.34,5.34,0.1,0.19,5
+Jaidon Anthony,Burnley,2743,55,5.13,5.13,0.09,0.17,8
+Wilson Isidor,Sunderland,1173,43,4.65,4.65,0.11,0.36,6
+Pedro Neto,Chelsea,2643,46,4.6,4.6,0.1,0.16,5
+Liam Delap,Chelsea,1139,36,4.56,4.56,0.13,0.36,1
+William Osula,Newcastle United,863,23,4.43,4.43,0.19,0.46,7
+Gabriel Martinelli,Arsenal,1079,29,4.39,4.39,0.15,0.37,1
+Chris Wood,Nottingham Forest,906,23,4.31,4.31,0.19,0.43,3
+Tijjani Reijnders,Manchester City,1640,49,4.22,4.22,0.09,0.23,5
+Donyell Malen,Aston Villa,680,27,4.18,4.18,0.15,0.55,4
+Kiernan Dewsbury-Hall,Everton,2635,39,4.06,4.06,0.1,0.14,8
+Yankuba Minteh,Brighton & Hove Albion,2398,41,3.95,3.95,0.1,0.15,3
+Kaoru Mitoma,Brighton & Hove Albion,1721,32,3.62,3.62,0.11,0.19,3
+Alejandro Garnacho,Chelsea,1283,33,3.6,3.6,0.11,0.25,1
+Yoane Wissa,Newcastle United,539,13,3.4,3.4,0.26,0.57,1
+Lyle Foster,Burnley,1372,20,3.29,3.29,0.16,0.22,3
+Kai Havertz,Arsenal,583,18,3.28,3.28,0.18,0.51,2
+Taiwo Awoniyi,Nottingham Forest,502,15,3.24,3.24,0.22,0.58,4
+Rodrigo Muniz,Fulham,997,32,3.23,3.23,0.1,0.29,1
+Dominic Solanke,Tottenham Hotspur,1000,20,3.22,3.22,0.16,0.29,3
+Emiliano Buendía,Aston Villa,1784,49,3.19,3.19,0.07,0.16,6
+Xavi Simons,Tottenham Hotspur,1769,42,3.03,3.03,0.07,0.15,2
+Joshua Zirkzee,Manchester United,666,25,2.96,2.96,0.12,0.4,2
+Estêvão,Chelsea,852,28,2.9,2.9,0.1,0.31,2
+Omar Marmoush,Manchester City,734,30,2.84,2.84,0.09,0.35,3
+Jérémy Doku,Manchester City,1784,39,2.8,2.8,0.07,0.14,5
+Georginio Rutter,Brighton & Hove Albion,1804,42,2.77,2.77,0.07,0.14,3
+Adam Armstrong,Wolverhampton,1146,18,2.75,1.93,0.15,0.22,2
+Callum Hudson Odoi,Nottingham Forest,1849,30,2.74,2.74,0.09,0.13,3
+Gabriel Jesus,Arsenal,421,19,2.68,2.68,0.14,0.57,3
+Justin Devenny,Crystal Palace,830,13,2.68,1.86,0.21,0.29,1
+Amine Adli,Bournemouth,1106,20,2.59,2.59,0.13,0.21,3
+Mathys Tel,Tottenham Hotspur,1358,35,2.51,2.51,0.07,0.17,4
+Hwang Hee-chan,Wolverhampton,1461,19,2.48,1.66,0.13,0.15,2
+Rayan,Bournemouth,1119,28,2.46,2.46,0.09,0.2,5
+Brennan Johnson,Crystal Palace,1752,23,2.46,2.46,0.11,0.13,2
+Alexander Isak,Liverpool,714,17,2.44,2.44,0.14,0.31,3
+Patrick Dorgu,Manchester United,1461,26,2.38,2.38,0.09,0.15,4
+Joelinton,Newcastle United,1953,32,2.31,2.31,0.07,0.11,2
+Charalampos Kostoulas,Brighton & Hove Albion,386,21,2.26,2.26,0.11,0.53,2
+Justin Kluivert,Bournemouth,951,17,2.24,2.24,0.13,0.21,2
+Trai Hume,Sunderland,3037,34,2.21,2.21,0.07,0.07,2
+Enes Ünal,Bournemouth,259,15,2.13,2.13,0.14,0.74,1
+Eliezer Mayenda,Sunderland,770,13,2.13,2.13,0.16,0.25,2
+Jack Grealish,Everton,1631,26,2.13,2.13,0.08,0.12,2
+Chemsdine Talbi,Sunderland,1561,25,2.11,2.11,0.08,0.12,4
+Armando Broja,Burnley,874,16,2.08,2.08,0.13,0.21,1
+Randal Kolo Muani,Tottenham Hotspur,1670,20,2.08,2.08,0.1,0.11,1
+Wilson Odobert,Tottenham Hotspur,990,22,2.07,2.07,0.09,0.19,0
+Samuel Chukwueze,Fulham,1075,25,2.07,2.07,0.08,0.17,3
+Eddie Nketiah,Crystal Palace,416,15,1.97,1.97,0.13,0.43,2
+Mateus Mané,Wolverhampton,1799,42,1.94,1.94,0.05,0.1,3
+Mohammed Kudus,Tottenham Hotspur,1545,26,1.93,1.93,0.07,0.11,2
+Tammy Abraham,Aston Villa,294,9,1.89,1.89,0.21,0.58,2
+Maxim De Cuyper,Brighton & Hove Albion,1443,13,1.85,1.85,0.14,0.12,2
+Anthony Elanga,Newcastle United,1338,17,1.57,1.57,0.09,0.11,0
+Marc Guiu,Chelsea,276,13,1.56,1.56,0.12,0.51,0
+Federico Chiesa,Liverpool,400,17,1.53,1.53,0.09,0.34,2
+Evann Guessand,Crystal Palace,933,11,1.53,1.53,0.14,0.15,1
+Marcus Edwards,Burnley,1073,23,1.53,1.53,0.07,0.13,1
+Oscar Bobb,Fulham,1050,12,1.5,1.5,0.13,0.13,0
+Jacob Bruun Larsen,Burnley,1038,17,1.38,1.38,0.08,0.12,0
+Noni Madueke,Arsenal,1226,26,1.27,1.27,0.05,0.09,3
+Loum Tchaouna,Burnley,1316,23,1.25,1.25,0.05,0.09,2
+Rio Ngumoha,Liverpool,582,16,1.24,1.24,0.08,0.19,2
+Kevin,Fulham,1037,25,1.24,1.24,0.05,0.11,1
+Joël Piroe,Leeds United,315,14,0.95,0.95,0.07,0.27,0
+Djed Spence,Tottenham Hotspur,2079,13,0.92,0.92,0.07,0.04,0
+Romaine Mundle,Sunderland,412,7,0.86,0.86,0.12,0.19,0
+Niclas Füllkrug,West Ham United,408,9,0.85,0.85,0.09,0.19,0
+Merlin Röhl,Everton,694,11,0.83,0.83,0.08,0.11,1
+Lorenzo Lucca,Nottingham Forest,135,4,0.79,0.79,,0.53,1
+Nilson Angulo,Sunderland,413,7,0.77,0.77,0.11,0.17,0
+Reiss Nelson,Brentford,152,5,0.69,0.69,0.14,0.41,0
+Fabio Carvalho,Brentford,128,2,0.67,0.67,,0.47,1
+Tyrique George,Everton,370,10,0.66,0.66,0.07,0.16,0
+Jadon Sancho,Aston Villa,891,10,0.66,0.66,0.07,0.07,0
+Adama Traoré,West Ham United,450,7,0.6,0.6,0.09,0.12,0
+Dilane Bakwa,Nottingham Forest,552,9,0.55,0.55,0.06,0.09,0
+Bertrand Traoré,Sunderland,638,13,0.55,0.55,0.04,0.08,1
+Leon Bailey,Aston Villa,466,8,0.5,0.5,0.06,0.1,0
+Stefanos Tzimas,Brighton & Hove Albion,164,4,0.46,0.46,,0.25,1
+Arnaud Kalimuendo,Nottingham Forest,106,4,0.45,0.45,,0.38,0
+Wilfried Gnonto,Leeds United,535,10,0.39,0.39,0.04,0.07,0
+Ben Gannon-Doak,Bournemouth,122,3,0.3,0.3,,0.22,0
+Jack Harrison,Leeds United,263,6,0.28,0.28,0.05,0.1,0
+Ashley Barnes,Burnley,92,2,0.25,0.25,,0.24,0
+Zeki Amdouni,Burnley,69,3,0.24,0.24,,0.31,0
+Shea Lacey,Manchester United,51,4,0.12,0.12,,0.21,0
+Callum Marshall,West Ham United,58,1,0.12,0.12,,0.19,0
+Jesse Derry,Chelsea,44,2,0.1,0.1,,0.2,0
+Romelle Donovan,Brentford,38,3,0.08,0.08,,0.19,0
+Luis Guilherme,West Ham United,121,1,0.07,0.07,,0.05,0
+Alysson,Aston Villa,56,1,0.04,0.04,,0.06,0
+Tom Watson,Brighton & Hove Albion,73,1,0.04,0.04,,0.05,0
+Sean Neave,Newcastle United,13,1,0.03,0.03,,0.21,0
+Dane Scarlett,Tottenham Hotspur,21,0,,,,,0
+Jaydon Banel,Burnley,9,0,,,,,0
+Jonah Kusi-Asare,Fulham,79,0,,,,,0
+Jota Silva,Nottingham Forest,11,0,,,,,0
+Kaye Furo,Brentford,9,0,,,,,0
+Luís Guilherme,West Ham United,121,1,,,,,0
+Mike Trésor,Burnley,63,0,,,,,0
+Nehemiah Oriola,Brighton & Hove Albion,1,0,,,,,0
+Odsonne Édouard,Crystal Palace,8,0,,,,,0
+Saša Kalajdžić,Wolverhampton,14,0,,,,,0
+Shumaira Mheuka,Chelsea,9,0,,,,,0

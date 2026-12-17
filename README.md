@@ -38,6 +38,8 @@ This project was originally developed as a data analysis and machine learning no
 
 I independently completed the data collection, cleaning, preprocessing, feature engineering, exploratory analysis and Linear Regression modelling.
 
-Claude AI was used to create a separate Streamlit dashboard to visualise and present the findings from my original notebook. The dashboard was not the primary focus of the project, and its implementation was AI-generated.
+The original analytical code and implementation can be found in the `notebooks/` folder of this repository.
+
+Claude AI was used to generate a separate Streamlit dashboard to visualise and present the findings from my original notebook. The dashboard was AI-generated and was not the primary focus of the project.
 
 The core analytical work and model development are my own.

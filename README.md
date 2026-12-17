@@ -34,8 +34,10 @@ Push to GitHub, then deploy at https://streamlit.io/cloud with `app.py` as the m
 
 ### AI Assistance & Contributions
 
-The data collection, cleaning, preprocessing, feature engineering, model development and analytical work were completed by me.
+This project was originally developed as a data analysis and machine learning notebook.
 
-Claude AI was used to generate and assist with the implementation of the Streamlit dashboard interface, including its visual presentation and page structure.
+I independently completed the data collection, cleaning, preprocessing, feature engineering, exploratory analysis and Linear Regression modelling.
 
-I take responsibility for the analytical work and acknowledge the use of AI-assisted development in the dashboard.
+Claude AI was used to create a separate Streamlit dashboard to visualise and present the findings from my original notebook. The dashboard was not the primary focus of the project, and its implementation was AI-generated.
+
+The core analytical work and model development are my own.
